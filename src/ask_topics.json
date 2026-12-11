@@ -1,0 +1,105 @@
+{
+  "pages": {
+    "overview": {
+      "topic": "overview",
+      "suggestions": [
+        "Where are we losing people and money across the group, and what should HR fix first?",
+        "Which entity has the weakest people metrics?"
+      ]
+    },
+    "headcount": {
+      "topic": "headcount",
+      "suggestions": [
+        "How has headcount moved by entity this year?",
+        "Where are we hiring and where are we losing people?"
+      ]
+    },
+    "attrition": {
+      "topic": "attrition",
+      "suggestions": [
+        "Why is attrition so high in Monterrey production?",
+        "Which functions lose the most people?"
+      ]
+    },
+    "recruiting": {
+      "topic": "recruiting",
+      "suggestions": [
+        "Why does Toronto take so long to fill roles?",
+        "Which open roles have been open longest, and what do they cost us?"
+      ]
+    },
+    "labor-cost": {
+      "topic": "labor-cost",
+      "suggestions": [
+        "Why is overtime so high in Houston production?",
+        "How is labour cost split by entity and wage type?"
+      ]
+    },
+    "compensation": {
+      "topic": "compensation",
+      "suggestions": [
+        "Why is Campinas paid so far below midpoint?",
+        "Where are people paid below 90% of their range?"
+      ]
+    },
+    "pay-equity": {
+      "topic": "pay-equity",
+      "suggestions": [
+        "How large is the gender pay gap in Stuttgart, and in which grades?",
+        "Which entities have an in-grade pay gap above 2%?"
+      ]
+    },
+    "absence": {
+      "topic": "absence",
+      "suggestions": [
+        "Where is sickness absence highest, and is it rising?",
+        "Does absence move with engagement?"
+      ]
+    },
+    "engagement": {
+      "topic": "engagement",
+      "suggestions": [
+        "Which units saw the biggest drop in manager support?",
+        "Did engagement predict where people left?"
+      ]
+    },
+    "talent": {
+      "topic": "talent",
+      "suggestions": [
+        "Which functions lose the most high performers?",
+        "How many regretted exits did we have, and where?"
+      ]
+    },
+    "learning": {
+      "topic": "learning",
+      "suggestions": [
+        "Where is safety certification overdue?",
+        "Which units complete compliance training late?"
+      ]
+    },
+    "workforce-risk": {
+      "topic": "workforce-risk",
+      "suggestions": [
+        "Where is the retirement cliff, and how many people does it cover?",
+        "Which functions need a succession plan first?"
+      ]
+    },
+    "payroll-audit": {
+      "topic": "payroll-audit",
+      "suggestions": [
+        "Who is still being paid after leaving, and how much?",
+        "How much has the group paid to terminated employees?"
+      ]
+    }
+  },
+  "askCortexPage": {
+    "topic": "general",
+    "suggestions": [
+      "Where are we losing people and money across the group, and what should HR fix first?",
+      "Why is attrition so high in Monterrey production?",
+      "How large is the gender pay gap in Stuttgart?",
+      "Who is still being paid after leaving the company?",
+      "Where is the retirement cliff?"
+    ]
+  }
+}
